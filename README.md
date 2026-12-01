@@ -25,8 +25,9 @@ A 3D dungeon crawler where you fight with fast melee combat against rooms of mon
 ### v0.2: Enemy + HP
 
 - [x] Create enemy capsule
-- [ ] HP system (shared by player and enemy)
-- [ ] Dies when HP hits 0
+- [x] HP system (shared by player and enemy)
+- [x] Player dies when HP hits 0
+- [ ] Enemy dies when HP hits 0
 
 ### v0.3: Player Attacking
 
@@ -36,7 +37,7 @@ A 3D dungeon crawler where you fight with fast melee combat against rooms of mon
 
 ### v0.4: Enemy Attacking Player
 
-- [ ] Players dies when HP hits 0
+- [ ] Players dies when HP hits 0 from attacks given by the enemy
 - [ ] Enemy capsule deals damage to player
 
 ### v0.5: Win + Lose
@@ -44,5 +45,9 @@ A 3D dungeon crawler where you fight with fast melee combat against rooms of mon
 - [ ] Player resets to beginning of game (AKA level 1)
 - [ ] Black rectangle door appears indicating winning.
 
+### v0.6: 
+
 ## Devlog
 - **2026-11-16:** Player movement and rotation working.
+- **2026-11-23:** Enemy Capsule Creation
+- **2026-11-25:** Player HP system creation + Player death

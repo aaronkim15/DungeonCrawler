@@ -132,6 +132,8 @@ GameObject:
   - component: {fileID: 128205275}
   - component: {fileID: 128205274}
   - component: {fileID: 128205273}
+  - component: {fileID: 128205279}
+  - component: {fileID: 128205278}
   m_Layer: 0
   m_Name: Enemy1
   m_TagString: Untagged
@@ -260,6 +262,32 @@ Transform:
   - {fileID: 828679422}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -0.822, y: 146.626, z: 0.969}
+--- !u!114 &128205278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128205272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d5d05cf190584a559a1bbad701f5b70, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  burst: {fileID: 9163842254569548763, guid: 8bc879cd9fafd40ffa590a2f5c42758d, type: 3}
+--- !u!114 &128205279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128205272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69bb6f0ba72ce4610aa44b78e738c289, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 100
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -874,7 +902,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69bb6f0ba72ce4610aa44b78e738c289, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  currentHealth: 0
   maxHealth: 100
 --- !u!1 &813670082
 GameObject:
@@ -889,6 +916,8 @@ GameObject:
   - component: {fileID: 813670085}
   - component: {fileID: 813670084}
   - component: {fileID: 813670083}
+  - component: {fileID: 813670089}
+  - component: {fileID: 813670088}
   m_Layer: 0
   m_Name: Enemy2
   m_TagString: Untagged
@@ -1017,6 +1046,32 @@ Transform:
   - {fileID: 487917607}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -1.268, y: 199.914, z: -0.079}
+--- !u!114 &813670088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 813670082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d5d05cf190584a559a1bbad701f5b70, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  burst: {fileID: 9163842254569548763, guid: 8bc879cd9fafd40ffa590a2f5c42758d, type: 3}
+--- !u!114 &813670089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 813670082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69bb6f0ba72ce4610aa44b78e738c289, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 100
 --- !u!1 &828679421
 GameObject:
   m_ObjectHideFlags: 0
